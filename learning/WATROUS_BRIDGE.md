@@ -44,4 +44,10 @@ The [frontier](../science/frontier.md) gives the project-specific steps. The ene
 
 The [asymptotics](../science/asymptotics.md) derive the large-bath consequences from this profile. An endpoint mismatch produces a finite-temperature coherence deficit that is exponentially small in ladder length at fixed $`q\lt 1`$. At $`q=1`$, an entire chain of small adjacent differences produces an inverse-square deficit. Fixed interior relaxation, simultaneous temperature scaling and the approach to maximal relaxation require their own parameter limits.
 
+## Apply the channel representation to two gaps
+
+Use the same [Watrous channel representation](https://cs.uwaterloo.ca/~watrous/TQI/), especially §§2.2.1–2.2.2, for the qutrit outer coherence. The principal Choi block now has both diagonal entries equal to $`1-p`$. Derive its scalar bound, then require equality in the Gibbs-weighted inner product of the two outer survival blocks. Equality aligns those matrices on every bath shell. Apply §1.1.3 to the common loss operator to convert a trace into a rank bound.
+
+For a first example take $`a=\delta,b=2\delta`$ and three bath energies $`0,\delta,3\delta`$. The middle bath partners of outer bath shell $`\delta`$ are $`0`$ and $`3\delta`$. Matching the two rotation angles gives equal outer losses and exact outer coherence $`1-p`$. Track these same partner requirements across several centers in the [qutrit proof](../science/two-gap-frontier.md). A used middle slot can serve as a center of another exchange, which is how an exact cycle exhausts the middle level.
+
 Use the [30 milestones](MILESTONES.md) to trace each step and the [verification guide](../verification/README.md) to reproduce the finite calculations.

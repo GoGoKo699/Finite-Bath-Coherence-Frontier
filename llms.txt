@@ -1,11 +1,12 @@
 # Finite-Bath Coherence Frontier
 
-> One resonant Gibbs ladder optimizes qubit coherence retention at a fixed relaxation probability under joint bounds on bath dimension and energy span.
+> Finite Gibbs baths under dimension and span caps determine optimal qubit coherence and the saturation boundary for an anharmonic qutrit.
 
 - [Overview](README.md): Main result, resource caps, asymptotic regimes, and reader routes.
 - [Model and exact result](science/model.md): Define the thermal operation, de-excitation probability, coherence coefficient, feasibility interval, and operational observables.
 - [Exact frontier](science/frontier.md): Derive the finite ladder profile and the rotation implementation. For the converse, follow the ordered singular values, scalar resonant chains, and monotone support functions.
 - [Finite-size loss](science/asymptotics.md): Use the squared residual for finite and infinite temperature, the joint high-temperature scaling, and near-full de-excitation.
+- [Two-gap qutrit](science/two-gap-frontier.md): For equal outer-to-middle population loss with no direct outer exchanges, use the fixed-spectrum rank optimization or the arbitrary-bath tree and cycle reduction. Commensurate gaps give a finite exact population edge at saturated outer coherence. Irrational gaps leave one unmatched mode in the bounded-span construction.
 - [Related work](references/RELATED_WORK.md): Distinguish the established unlimited-bath envelope and finite approximations from the optimized finite-caps result.
 - [Bibliography](references/references.bib): Primary sources and anchor.
 
@@ -16,3 +17,5 @@
 - [Verification](verification/README.md): Commands, expected checks, and coverage.
 
 Fix the population transition before comparing coherence. The frontier gives the maximum magnitude at each feasible transition. The exponential law holds at fixed positive inverse temperature. The inverse-square crossover holds when inverse temperature times the number of levels stays bounded. The model supplies exact Gibbs preparation, energy conservation and sector-resolved interactions.
+
+For the qutrit, the finite calculation determines the range of equal outer losses for which the complete-positivity bound on outer coherence is attained. The population-only dimension at the edge has a separate proof and is given at infinite temperature.
