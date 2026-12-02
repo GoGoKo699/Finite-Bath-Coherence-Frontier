@@ -122,6 +122,6 @@ Hold $`L\beta\Delta`$ fixed as the bath grows. Track the endpoint, the Gibbs nor
 
 Compare the population slack with the last Gibbs weight. Determine which term controls the retained coherence in the boundary layer and distinguish this scaling from fixed interior $`p`$. Uses M18 and M25–M26. Read the [asymptotics](../science/asymptotics.md).
 
-### M30 · How do the finite theorem and the limiting laws guide a choice of bath?
+### M30 · How does a second gap change the bath-design problem?
 
-Given $`\beta,\Delta,p`$ and bath caps, determine feasibility, recover the optimal rotations, and select the applicable accuracy law. Reproduce a finite-ladder case and a size-scaling check, and explain which claims follow from the proofs. Uses M24–M29 and the [verification guide](../verification/README.md).
+Use M03, M07, M09–M10 and M24–M29. Contrast the finite qubit coherence deficit with a qutrit example that attains the full Choi bound. Construct both exchanges at outer bath energy $`a`$ using the three bath levels $`0,a,a+b`$, then track how the middle-level partners connect several such centers. Derive the rational cycle condition and explain why the associated bath needs twice as many slots as the period. Reproduce one qutrit example and one qubit scaling check using the [verification guide](../verification/README.md). Read the [two-gap construction](../science/two-gap-frontier.md).

@@ -14,6 +14,14 @@ Scharlau and Müller analyze finite Gibbs baths for diagonal cooling, including 
 
 [Thermal-Syndrome-Decoding](https://github.com/GoGoKo699/Thermal-Syndrome-Decoding/blob/ce8c6507373d6454d1825ec824a430829e3e6a7a/science/thermal-decoder.md) uses the same decomposition into multiplicity layers to count unmatched Gibbs modes. Its four-level recovery pairs one active diagonal block with a spectator and optimizes entanglement fidelity. The present problem pairs two adjacent active survival blocks at fixed qubit relaxation. Their product determines why a nonuniform profile and a whole-chain optimization are needed.
 
+## Two distinct gaps and a shared middle level
+
+The mode decomposition and scalar completely positive coherence bound follow from time-translation covariance and a positive Choi matrix. The qutrit proof uses the equality condition in the Gibbs-weighted pairing of survival blocks, then optimizes the shared supply of middle-level transitions. [Lostaglio et al., 2015](https://doi.org/10.1103/PhysRevX.5.021001)
+
+Ćwikliński and Studziński use the same collinearity principle to study when several coherence-transfer bounds can be attained by one operation. In their Appendix E, two coordinated exchanges on disjoint system labels share a Gibbs ladder. Their four-level zero-pattern constraint concerns simultaneous saturation of two coherence bounds. Here both exchanges use the middle system level and the objective is one outer coherence at prescribed populations. Orthogonality in that shared level gives the rank constraints, finite bath construction and exact dimension and span costs. [Ćwikliński and Studziński, 2026, Appendix E](https://borowiecki.dev/pdf/2608.11872)
+
+Vom Ende studies resonant bath spectra and the discontinuity of thermal operations when Bohr frequencies coincide. Here the gaps are distinct throughout. The ratio affects whether the two resonant shifts form a finite cycle. The cycle criterion controls exact attainment of a specified point under finite bath caps. [Vom Ende, 2022, §III.B](https://arxiv.org/abs/2207.11189)
+
 ## Educational source
 
 John Watrous develops the channel, dilation and operator-norm preliminaries in *The Theory of Quantum Information*. The [educational bridge](../learning/WATROUS_BRIDGE.md) connects the relevant sections to the finite-bath calculation. [Watrous, 2018](https://cs.uwaterloo.ca/~watrous/TQI/)

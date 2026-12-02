@@ -15,4 +15,16 @@ python3 verification/verify_frontier.py
 
 The fixed-temperature deficit is evaluated as a sum of squared residuals to avoid cancellation between nearly equal coherences. In the joint limit the script solves the continuum norm condition by bisection and integrates the squared residual by Simpson quadrature. It integrates the continuum tail separately in closed form to resolve the exponentially small coefficient. Each printed ratio compares a numerical result with its predicted leading term and should approach one in the stated limit.
 
+## Two-gap qutrit
+
+Run the standard-library companion check from the repository root.
+
+```bash
+python3 verification/verify_two_gap.py
+```
+
+The script builds the joint energy-conserving rotations and independently traces out the Gibbs bath. It checks the rational construction for six gap ratios with full and partial exchanges at three temperatures, the smaller population-only baths, and the irrational orbit construction at 16 bath sizes. It also compares the span-constrained recurrence to exhaustive small binary trees and tests a bath with repeated energies. The script ends with `All two-gap checks passed.` The [analytical proof](../science/two-gap-frontier.md) establishes optimality over arbitrary spectra.
+
+## Qubit script output
+
 The script ends with `All finite-bath checks passed.` These checks test finite examples and convergence. The linked proofs establish the global bounds and limits.
