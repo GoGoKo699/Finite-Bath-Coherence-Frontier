@@ -42,6 +42,6 @@ The bath can thus realize $`|c|=\sqrt{1-(1+q)p}`$ for $`0\le p\le 1/(1+q)`$. The
 
 The [frontier](../science/frontier.md) gives the project-specific steps. The energy-sector decomposition pairs survival singular values, and adjacent sectors contribute through their sorted products. A longest-ladder comparison then bounds every bath that fits the same dimension and bandwidth caps. The construction saturates that comparison with independent real rotations on one nondegenerate ladder.
 
-The [asymptotics](../science/asymptotics.md) derive the large-bath consequences from this profile. An endpoint mismatch produces a finite-temperature coherence deficit that is exponentially small in ladder length at fixed $`q<1`$. At $`q=1`$, an entire chain of small adjacent differences produces an inverse-square deficit. Fixed interior relaxation, simultaneous temperature scaling and the approach to maximal relaxation require their own parameter limits.
+The [asymptotics](../science/asymptotics.md) derive the large-bath consequences from this profile. An endpoint mismatch produces a finite-temperature coherence deficit that is exponentially small in ladder length at fixed $`q\lt 1`$. At $`q=1`$, an entire chain of small adjacent differences produces an inverse-square deficit. Fixed interior relaxation, simultaneous temperature scaling and the approach to maximal relaxation require their own parameter limits.
 
 Use the [30 milestones](MILESTONES.md) to trace each step and the [verification guide](../verification/README.md) to reproduce the finite calculations.

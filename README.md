@@ -14,9 +14,9 @@ Let $`q=e^{-\beta\Delta}`$. At feasible $`p`$, define the coherence deficit as t
 
 | Regime | Optimal coherence deficit |
 | --- | --- |
-| Fixed $`0<q<1`$ and fixed $`0<p<1`$ | Positive coefficient times $`q^L`$ |
-| Infinite temperature and fixed $`0<p<1`$ | Positive coefficient times $`L^{-2}`$ |
-| $`L\beta\Delta\to b`$ finite and fixed $`0<p<1`$ | $`K_p(b)/L^2`$ to leading order |
+| Fixed $`0\lt q\lt 1`$ and fixed $`0\lt p\lt 1`$ | Positive coefficient times $`q^L`$ |
+| Infinite temperature and fixed $`0\lt p\lt 1`$ | Positive coefficient times $`L^{-2}`$ |
+| $`L\beta\Delta\to b`$ finite and fixed $`0\lt p\lt 1`$ | $`K_p(b)/L^2`$ to leading order |
 
 The same finite profile resolves the [nearly complete relaxation limit](science/asymptotics.md#near-the-full-de-excitation-endpoint), where feasibility and retained coherence both depend on the Gibbs weight of the last level. For fixed relaxation and small coherence tolerance, the required dimension is logarithmic in inverse tolerance at fixed positive inverse temperature and proportional to inverse square root at infinite temperature.
 
@@ -35,7 +35,7 @@ The bounds apply to the entire qubit channel, including inputs entangled with a 
 
 Start with the [Watrous bridge](learning/WATROUS_BRIDGE.md) for the channel model and a worked two-level bath. The [30 milestones](learning/MILESTONES.md) lead from the operator prerequisites to the converse and crossover. The [reading guide](llms.txt) locates the proofs and assumptions.
 
-Run the [verification suite](verification/README.md) from the repository root:
+Run the [verification suite](verification/README.md) from the repository root.
 
 ```bash
 python3 verification/verify_frontier.py

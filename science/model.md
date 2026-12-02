@@ -4,7 +4,7 @@ A qubit can give energy to a reservoir while retaining part of the phase of its 
 
 ## Allowed operation
 
-The system Hamiltonian is $`H_S=\operatorname{diag}(0,\Delta)`$, with $`\Delta>0`$. A bath with Hamiltonian $`H_B`$ starts in the Gibbs state $`\gamma_B=e^{-\beta H_B}/Z_B`$. The same deterministic channel acts on any qubit input, including when the qubit is entangled with an untouched reference:
+The system Hamiltonian is $`H_S=\operatorname{diag}(0,\Delta)`$, with $`\Delta\gt 0`$. A bath with Hamiltonian $`H_B`$ starts in the Gibbs state $`\gamma_B=e^{-\beta H_B}/Z_B`$. The following deterministic channel acts on any qubit input, including when the qubit is entangled with an untouched reference.
 
 ```math
 \Phi(X)=\operatorname{Tr}_B[U(X\otimes\gamma_B)U^\dagger],
@@ -16,7 +16,7 @@ We assume finite $`\beta\ge 0`$ and use $`q=e^{-\beta\Delta}`$. At infinite temp
 
 ## Channel coordinates
 
-Let $`p=\langle0|\Phi(|1\rangle\langle1|)|0\rangle`$. The operation preserves the system's Gibbs state, so its reverse transition has probability $`qp`$. Time-translation covariance implies $`\Phi(|0\rangle\langle1|)=c|0\rangle\langle1|`$. Hence $`p`$ and the complex coefficient $`c`$ determine the entire channel:
+Let $`p=\langle0|\Phi(|1\rangle\langle1|)|0\rangle`$. The operation preserves the system's Gibbs state, so its reverse transition has probability $`qp`$. Time-translation covariance implies $`\Phi(|0\rangle\langle1|)=c|0\rangle\langle1|`$. Together $`p`$ and the complex coefficient $`c`$ determine the entire channel.
 
 ```math
 \Phi(\rho)=

@@ -4,7 +4,7 @@ Write $`p`$ for de-excitation and $`c`$ for the coherence multiplier in the [cha
 
 ## A resonant ladder
 
-Let the $`L`$ bath energies be $`n\Delta`$, $`0\le n<L`$. In each two-dimensional sector spanned by $`|0,n\rangle`$ and $`|1,n-1\rangle`$, choose a real rotation with cosine $`a_n\in[0,1]`$ for $`1\le n<L`$. The isolated endpoints give $`a_0=a_L=1`$. The sectors are disjoint, so one energy-conserving unitary implements all rotations. Tracing out the Gibbs bath gives
+Let the $`L`$ bath energies be $`n\Delta`$, $`0\le n\lt L`$. In each two-dimensional sector spanned by $`|0,n\rangle`$ and $`|1,n-1\rangle`$, choose a real rotation with cosine $`a_n\in[0,1]`$ for $`1\le n\lt L`$. The isolated endpoints give $`a_0=a_L=1`$. The sectors are disjoint, so one energy-conserving unitary implements all rotations. Tracing out the Gibbs bath gives
 
 ```math
 p=\frac{1}{Z_L}\sum_{n=0}^{L-2} q^n(1-a_{n+1}^2),
@@ -12,7 +12,7 @@ p=\frac{1}{Z_L}\sum_{n=0}^{L-2} q^n(1-a_{n+1}^2),
 c=\frac{1}{Z_L}\sum_{n=0}^{L-1}q^n a_na_{n+1}.
 ```
 
-In sector $`n`$, the unitary rotates by $`\arccos a_n`$; in a joint basis ordered as above its diagonal entries are $`a_n`$ and its off-diagonal entries are opposite signs of $`\sqrt{1-a_n^2}`$. For general phases, the absolute coherence is at most the positive sum above, by the triangle inequality. The real rotations attain that sum. This gives both feasibility and the objective.
+In sector $`n`$, the unitary rotates by $`\arccos a_n`$. In the joint basis ordered as above, its diagonal entries are $`a_n`$ and its off-diagonal entries are opposite signs of $`\sqrt{1-a_n^2}`$. For general phases, the absolute coherence is at most the positive sum above, by the triangle inequality. The real rotations attain that sum. This gives both feasibility and the objective.
 
 ## Optimal amplitudes
 
@@ -23,7 +23,7 @@ x_0=1,\quad x_L=q^{L/2},\qquad
 \sum_{n=1}^{L-1}x_n^2=qZ_L(1-p)-q^L.
 ```
 
-The objective is $`\sum_{n=0}^{L-1}x_nx_{n+1}/(\sqrt q Z_L)`$. For an interior feasible $`p`$, its maximum is obtained from the unique $`\kappa>-\frac12\log q`$ satisfying the norm equation above, with
+The objective is $`\sum_{n=0}^{L-1}x_nx_{n+1}/(\sqrt q Z_L)`$. For an interior feasible $`p`$, its maximum is obtained from the unique $`\kappa\gt -\frac12\log q`$ satisfying the norm equation above, with
 
 ```math
 x_n=
@@ -39,7 +39,7 @@ Bisection in $`\kappa`$ and $`L-1`$ rotations give the attaining procedure for i
 
 ## Arbitrary spectra and degeneracies
 
-Let $`\mathcal B_E`$ have dimension $`d_E`$. Missing energies have dimension zero. The unitary at total energy $`E`$ acts on $`|0\rangle\mathcal B_E\oplus|1\rangle\mathcal B_{E-\Delta}`$. Write its diagonal blocks as $`G_E`$ and $`B_{E-\Delta}`$ respectively. In shell $`E`$, the two staying amplitudes in the coherence are therefore from adjacent total-energy sectors:
+Let $`\mathcal B_E`$ have dimension $`d_E`$. Missing energies have dimension zero. The unitary at total energy $`E`$ acts on $`|0\rangle\mathcal B_E\oplus|1\rangle\mathcal B_{E-\Delta}`$. Write its diagonal blocks as $`G_E`$ and $`B_{E-\Delta}`$ respectively. In shell $`E`$, the two staying amplitudes in the coherence are therefore from adjacent total-energy sectors.
 
 ```math
 c=\frac1{Z_B}\sum_E e^{-\beta E}\operatorname{Tr}(G_E B_E^\dagger),
@@ -57,7 +57,7 @@ Each component has length at most $`L=\min\{D,1+\lfloor W/\Delta\rfloor\}`$. To 
 
 Let $`F_m(p)`$ be the positive frontier for length $`m`$. Using variables $`y_n=a_n^2`$, the objective is a sum of geometric means and is concave, while $`p`$ is affine. It follows that $`F_m`$ is concave on its feasible interval. For $`h_m(\mu)=\max_p(F_m(p)+\mu p)`$ we will show that $`h_m(\mu)`$ grows with $`m`$ for every real slope $`\mu`$.
 
-For $`\mu\le(1+q)/2`$, the inequalities $`F_m(p)\le C_\infty(p)\le 1-(1+q)p/2`$ show that $`h_m=1`$. Set $`t=\mu/\sqrt q`$, $`t_0=(1+q)/(2\sqrt q)`$, and let $`v_i=q^{i/2}`$ be the identity profile on the interior path. For $`t>t_0`$, completing the square about $`v`$ in the penalized problem gives
+For $`\mu\le(1+q)/2`$, the inequalities $`F_m(p)\le C_\infty(p)\le 1-(1+q)p/2`$ show that $`h_m=1`$. Set $`t=\mu/\sqrt q`$, $`t_0=(1+q)/(2\sqrt q)`$, and let $`v_i=q^{i/2}`$ be the identity profile on the interior path. For $`t\gt t_0`$, completing the square about $`v`$ in the penalized problem gives
 
 ```math
 h_m(\mu)-1=
