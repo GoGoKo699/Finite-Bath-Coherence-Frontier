@@ -25,7 +25,7 @@ In the Choi representation, positivity of the block with diagonal $`(1-qp,1-p)`$
 |c|\le\sqrt{(1-p)(1-qp)}.
 ```
 
-The Choi bound allows all completely positive channels with this population and coherence structure. To identify the allowed channels at a finite bath size, the project imposes the energy conservation and Gibbs weights of a finite dilation on top of those channel constraints. The [model](../science/model.md) specifies this access.
+The Choi bound gives the completely positive boundary for this population and coherence structure. To find the maximum finite-bath coherence, the project also imposes energy conservation and the Gibbs weights of a finite dilation. The [model](../science/model.md) specifies this access.
 
 ## Work through a two-level bath
 

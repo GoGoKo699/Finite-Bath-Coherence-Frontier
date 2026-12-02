@@ -15,4 +15,4 @@
 - [30 milestones](learning/MILESTONES.md): From the operation model through the exact construction and converse to the limiting regimes.
 - [Verification](verification/README.md): Commands, expected checks, and coverage.
 
-Fix the population transition before comparing coherence. The frontier is the maximum magnitude, not a description of all attainable complex multipliers at finite caps. The exponential law holds at fixed positive inverse temperature. The inverse-square crossover holds when inverse temperature times the number of levels stays bounded. The model supplies exact Gibbs preparation, energy conservation and sector-resolved interactions.
+Fix the population transition before comparing coherence. The frontier gives the maximum magnitude at each feasible transition. The exponential law holds at fixed positive inverse temperature. The inverse-square crossover holds when inverse temperature times the number of levels stays bounded. The model supplies exact Gibbs preparation, energy conservation and sector-resolved interactions.
