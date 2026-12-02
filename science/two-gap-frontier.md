@@ -4,7 +4,7 @@ A single finite Gibbs bath can attain the complete-positivity coherence bound wh
 
 ## Channel and resources
 
-Use the deterministic thermal operation of the [qubit model](model.md) with system Hamiltonian $`H_S=\operatorname{diag}(0,a,a+b)`$, where $`a,b\gt0`$ and $`a\ne b`$. The Gibbs bath has dimension at most $`D`$, span at most $`W`$ and finite inverse temperature $`\beta\ge0`$. Its arbitrary energy multiplicities are $`d_E`$ and $`Z_B=\sum_E d_E e^{-\beta E}`$. All bath slots count. One unitary conserves the total energy exactly and the bath is discarded.
+Use the deterministic thermal operation of the [qubit model](model.md) with system Hamiltonian $`H_S=\mathrm{diag}(0,a,a+b)`$, where $`a,b\gt0`$ and $`a\ne b`$. The Gibbs bath has dimension at most $`D`$, span at most $`W`$ and finite inverse temperature $`\beta\ge0`$. Its arbitrary energy multiplicities are $`d_E`$ and $`Z_B=\sum_E d_E e^{-\beta E}`$. All bath slots count. One unitary conserves the total energy exactly and the bath is discarded.
 
 Write $`P_{j|i}`$ for the final level $`j`$ probability from input $`i`$. Impose $`P_{2|0}=P_{0|2}=0`$ and equal outer losses $`P_{1|0}=P_{1|2}=p`$. At each joint energy, the outer-to-outer blocks vanish because the Gibbs state has full support. Row and column normalization imply equal squared Frobenius norms for each pair of opposite adjacent transitions in that sector. Shifting the bath weights gives
 
@@ -16,7 +16,7 @@ p\le p_*:=\frac{1}{\alpha},\qquad \alpha=e^{\beta a}+e^{-\beta b}.
 Let $`c_{02}=\langle0|\Phi(|0\rangle\langle2|)|2\rangle`$. This outer coherence is its own time-translation mode. If $`A_{i,E}`$ is the same-level survival block on bath shell $`E`$ for system level $`i`$, then
 
 ```math
-c_{02}=\frac{1}{Z_B}\sum_E e^{-\beta E}\operatorname{Tr}(A_{0,E}A_{2,E}^{\dagger}),\qquad
+c_{02}=\frac{1}{Z_B}\sum_E e^{-\beta E}\mathrm{Tr}(A_{0,E}A_{2,E}^{\dagger}),\qquad
 \frac{1}{Z_B}\sum_E e^{-\beta E}\|A_{i,E}\|_F^2=1-p\quad(i=0,2).
 ```
 
