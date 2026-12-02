@@ -11,13 +11,13 @@ The learning anchor is John Watrous, [*The Theory of Quantum Information*](https
 
 ## Read the output as a channel
 
-The system register $`S`$ is a qubit with Hamiltonian $`H_S=\operatorname{diag}(0,\Delta)`$. The bath register $`B`$ begins in $`\tau_B=e^{-\beta H_B}/\operatorname{Tr}(e^{-\beta H_B})`$. In Watrous's notation the system channel $`\Phi\in\mathrm{C}(S,S)`$ acts by joint unitary evolution and reduction.
+The system register $`S`$ is a qubit with Hamiltonian $`H_S=\mathrm{diag}(0,\Delta)`$. The bath register $`B`$ begins in $`\tau_B=e^{-\beta H_B}/\mathrm{Tr}(e^{-\beta H_B})`$. In Watrous's notation the system channel $`\Phi\in\mathrm{C}(S,S)`$ acts by joint unitary evolution and reduction.
 
 ```math
-\Phi(X)=\operatorname{Tr}_B[U(X\otimes\tau_B)U^\dagger].
+\Phi(X)=\mathrm{Tr}_B[U(X\otimes\tau_B)U^\dagger].
 ```
 
-Exact conservation of the total energy makes the channel preserve the diagonal and off-diagonal mode structure of the input. Write $`p`$ for the probability of $`1\to0`$, $`qp`$ for the probability of $`0\to1`$, and $`c`$ for the factor on $`|0\rangle\langle1|`$, where $`q=e^{-\beta\Delta}`$. The relation between the two transition probabilities follows from preservation of the Gibbs state. For an input correlated with a reference $`R`$, the same parameters specify $`\Phi\otimes\operatorname{id}_R`$.
+Exact conservation of the total energy makes the channel preserve the diagonal and off-diagonal mode structure of the input. Write $`p`$ for the probability of $`1\to0`$, $`qp`$ for the probability of $`0\to1`$, and $`c`$ for the factor on $`|0\rangle\langle1|`$, where $`q=e^{-\beta\Delta}`$. The relation between the two transition probabilities follows from preservation of the Gibbs state. For an input correlated with a reference $`R`$, the same parameters specify $`\Phi\otimes\mathrm{id}_R`$.
 
 In the Choi representation, positivity of the block with diagonal $`(1-qp,1-p)`$ and off-diagonal entries $`c,\bar c`$ gives
 

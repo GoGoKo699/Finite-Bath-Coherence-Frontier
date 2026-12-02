@@ -42,12 +42,12 @@ Bisection in $`\kappa`$ and $`L-1`$ rotations give the attaining procedure for i
 Let $`\mathcal B_E`$ have dimension $`d_E`$. Missing energies have dimension zero. The unitary at total energy $`E`$ acts on $`|0\rangle\mathcal B_E\oplus|1\rangle\mathcal B_{E-\Delta}`$. Write its diagonal blocks as $`G_E`$ and $`B_{E-\Delta}`$ respectively. In shell $`E`$, the two staying amplitudes in the coherence are therefore from adjacent total-energy sectors.
 
 ```math
-c=\frac1{Z_B}\sum_E e^{-\beta E}\operatorname{Tr}(G_E B_E^\dagger),
+c=\frac1{Z_B}\sum_E e^{-\beta E}\mathrm{Tr}(G_E B_E^\dagger),
 \qquad
 p=\frac1{Z_B}\sum_E e^{-\beta E}\bigl(d_E-\|B_E\|_F^2\bigr).
 ```
 
-For each sector, the cosine-sine decomposition of the unitary makes the first $`\min(d_E,d_{E-\Delta})`$ entries of the increasingly sorted singular values of the two diagonal blocks identical. The unmatched entries are ones. Von Neumann's trace inequality bounds $`|\operatorname{Tr}(G_E B_E^\dagger)|`$ by the sum of products of their increasingly sorted singular values.
+For each sector, the cosine-sine decomposition of the unitary makes the first $`\min(d_E,d_{E-\Delta})`$ entries of the increasingly sorted singular values of the two diagonal blocks identical. The unmatched entries are ones. Von Neumann's trace inequality bounds $`|\mathrm{Tr}(G_E B_E^\dagger)|`$ by the sum of products of their increasingly sorted singular values.
 
 Separate bath energies into cosets modulo $`\Delta`$. Within each coset, put the $`j`$th singular-value slot in every shell that has $`d_E\ge j`$. Join that slot across consecutive shells. A connected component of these slots is an ordinary nondegenerate ladder. Each absent neighboring slot forces one endpoint cosine to equal one. Each occupied neighboring pair shares the same cosine by the cosine-sine decomposition. The downward probability is exactly the Gibbs-weighted average of the component downward probabilities. The coherence is bounded by the same weighted average of the positive component coherences. The weight of a component is its share of $`Z_B`$, including the Boltzmann factor of its lowest energy. Equivalently, choosing independent real exchange rotations in the component basis realizes those products together.
 

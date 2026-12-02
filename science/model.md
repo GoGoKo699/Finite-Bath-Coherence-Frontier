@@ -4,10 +4,10 @@ A qubit can give energy to a reservoir while retaining part of the phase of its 
 
 ## Allowed operation
 
-The system Hamiltonian is $`H_S=\operatorname{diag}(0,\Delta)`$, with $`\Delta\gt 0`$. A bath with Hamiltonian $`H_B`$ starts in the Gibbs state $`\gamma_B=e^{-\beta H_B}/Z_B`$. The following deterministic channel acts on any qubit input, including when the qubit is entangled with an untouched reference.
+The system Hamiltonian is $`H_S=\mathrm{diag}(0,\Delta)`$, with $`\Delta\gt 0`$. A bath with Hamiltonian $`H_B`$ starts in the Gibbs state $`\gamma_B=e^{-\beta H_B}/Z_B`$. The following deterministic channel acts on any qubit input, including when the qubit is entangled with an untouched reference.
 
 ```math
-\Phi(X)=\operatorname{Tr}_B[U(X\otimes\gamma_B)U^\dagger],
+\Phi(X)=\mathrm{Tr}_B[U(X\otimes\gamma_B)U^\dagger],
 \qquad
 [U,H_S\otimes I+I\otimes H_B]=0.
 ```
