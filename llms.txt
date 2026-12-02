@@ -1,0 +1,18 @@
+# Finite-Bath Coherence Frontier
+
+> One resonant Gibbs ladder optimizes qubit coherence retention at a fixed relaxation probability under joint bounds on bath dimension and energy span.
+
+- [Overview](README.md): Main result, resource caps, asymptotic regimes, and reader routes.
+- [Model and exact result](science/model.md): Define the thermal operation, de-excitation probability, coherence coefficient, feasibility interval, and operational observables.
+- [Exact frontier](science/frontier.md): Derive the finite ladder profile and the rotation implementation. For the converse, follow the ordered singular values, scalar resonant chains, and monotone support functions.
+- [Finite-size loss](science/asymptotics.md): Use the squared residual for finite and infinite temperature, the joint high-temperature scaling, and near-full de-excitation.
+- [Related work](references/RELATED_WORK.md): Distinguish the established unlimited-bath envelope and finite approximations from the optimized finite-caps result.
+- [Bibliography](references/references.bib): Primary sources and anchor.
+
+## Study and reproduction
+
+- [Watrous bridge](learning/WATROUS_BRIDGE.md): Chapter pointers, notation translation, and a two-level bath example.
+- [30 milestones](learning/MILESTONES.md): From the operation model through the exact construction and converse to the limiting regimes.
+- [Verification](verification/README.md): Commands, expected checks, and coverage.
+
+Fix the population transition before comparing coherence. The frontier is the maximum magnitude, not a description of all attainable complex multipliers at finite caps. The exponential law holds at fixed positive inverse temperature. The inverse-square crossover holds when inverse temperature times the number of levels stays bounded. The model supplies exact Gibbs preparation, energy conservation and sector-resolved interactions.
